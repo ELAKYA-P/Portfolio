@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ela's Homemade Food</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff7ed;
+      color: #432818;
+    }
+    header {
+      background: #bc6c25;
+      color: #fff;
+      padding: 30px 0 10px 0;
+      text-align: center;
+    }
+    header .contact-details {
+      margin: 10px 0;
+    }
+    header .links a {
+      margin: 0 15px;
+      color: #fee6b9;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 30px 15px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h2 {
+      color: #d4a373;
+      margin-bottom: 15px;
+    }
+    .food-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .food-card {
+      flex: 1 1 240px;
+      background: #faedcd;
+      padding: 18px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(220, 137, 40, 0.12);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    input, textarea {
+      padding: 9px;
+      border-radius: 4px;
+      border: 1px solid #ffd7ba;
+      background: #fffbe8;
+      color: #432818;
+    }
+    button {
+      background: #bc6c25;
+      color: #fff;
+      padding: 10px 0;
+      font-weight: bold;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #a25a17;
+    }
+    footer {
+      background: #432818;
+      color: #fff;
+      text-align: center;
+      padding: 18px 0;
+    }
+    .social a {
+      margin: 0 8px;
+      color: #fee6b9;
+      text-decoration: none;
+    }
+    @media (max-width:700px) {
+      .food-grid { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="intro">
+      <h1>Ela's Homemade Food</h1>
+      <p>Welcome! Fresh, delicious meals cooked with love.</p>
+      <div class="contact-details">
+        <span>Email: ela.food@example.com</span>
+        <span>Phone: +1 234 567 8901</span>
+      </div>
+      <div class="links">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="portfolio">
+      <h2>Our Specialties</h2>
+      <div class="food-grid">
+        <div class="food-card">
+          <h3>Chocolate Cake</h3>
+          <p>Rich, moist chocolate cake made from scratch.</p>
+        </div>
+        <div class="food-card">
+          <h3>Fresh Pasta</h3>
+          <p>Authentic handmade pasta with seasonal ingredients.</p>
+        </div>
+        <div class="food-card">
+          <h3>Artisan Bread</h3>
+          <p>Crusty, fragrant, and full of flavor—perfect for any meal.</p>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About Ela</h2>
+      <p>
+        Ela is passionate about homemade food, pouring years of experience and warmth into every dish. From desserts to savory classics, each plate tells a story of care and tradition.
+      </p>
+    </section>
+    <section id="contact">
+      <h2>Send a Message</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <div id="formMessage"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-content">
+      <span>&copy; 2025 Ela's Homemade Food</span>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('contactForm').onsubmit = function(e) {
+      e.preventDefault();
+      document.getElementById('formMessage').textContent = "Thank you for reaching out!";
+      this.reset();
+    };
+  </script>
+</body>
+</html>
